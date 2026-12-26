@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: #333;
+  background: #f5f7fa;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* 高亮样式（全局） */
+.hl-green {
+  background-color: #d4efdf;
+  border-radius: 2px;
+  padding: 1px 2px;
+}
+
+.hl-yellow {
+  background-color: #fef9e7;
+  border-radius: 2px;
+  padding: 1px 2px;
+}
+
+/* 管理员标红 */
+.admin-highlight-red {
+  background-color: #ffcccc;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
